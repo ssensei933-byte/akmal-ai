@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akmal AI</title>
+<meta name="description" content="Platform untuk merancang, menguji, dan meluncurkan proyek AI tanpa ribet mengatur infrastruktur.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #0f172a;
+    --muted: #475569;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --card: #f8fafc;
+    --border: #e2e8f0;
+    --radius: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #020617;
+      --fg: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --card: #0f172a;
+      --border: #1e293b;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+    font-size: clamp(1rem, 1vw + 0.5rem, 1.125rem);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { max-width: 100%; display: block; }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+  }
+  .logo { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.5px; }
+  nav ul { display: flex; gap: 1.5rem; list-style: none; }
+  nav a { color: var(--fg); font-weight: 600; text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+  .theme-toggle {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--fg);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .theme-toggle:hover { background: var(--border); }
+  .hero {
+    padding: 4rem 0 3rem;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 5vw + 1rem, 3.5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+    letter-spacing: -1px;
+  }
+  .hero p {
+    color: var(--muted);
+    font-size: clamp(1rem, 2vw + 0.5rem, 1.25rem);
+    max-width: 600px;
+    margin: 0 auto 2rem;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: 0.9rem 1.6rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  .btn:hover { background: var(--accent-hover); }
+  .btn-outline {
+    background: transparent;
+    border: 2px solid var(--border);
+    color: var(--fg);
+    margin-left: 0.75rem;
+  }
+  .btn-outline:hover { border-color: var(--fg); }
+  section { padding: 3rem 0; }
+  h2 {
+    font-size: clamp(1.5rem, 3vw + 1rem, 2rem);
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+  .card h3 { margin-bottom: 0.75rem; font-size: 1.125rem; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+  .contact {
+    text-align: center;
+  }
+  .contact p { color: var(--muted); margin-bottom: 1.5rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  @media (max-width: 600px) {
+    nav ul { gap: 1rem; font-size: 0.9rem; }
+    .hero { padding: 3rem 0 2rem; }
+  }
+</style>
+</head>
+<body>
+<header class="container">
+  <div class="logo">Akmal AI</div>
+  <nav>
+    <ul>
+      <li><a href="#fitur">Fitur</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+  <button class="theme-toggle" id="theme">Ganti tema</button>
+</header>
+
+<section class="hero container">
+  <h1>Bangun ide dengan AI yang mengerti konteks Anda</h1>
+  <p>Platform untuk merancang, menguji, dan meluncurkan proyek AI tanpa ribet mengatur infrastruktur.</p>
+  <a href="#mulai" class="btn">Mulai proyek gratis</a>
+  <a href="#dokumentasi" class="btn btn-outline">Lihat dokumentasi</a>
+</section>
+
+<section id="fitur" class="container">
+  <h2>Fitur utama</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Model cepat</h3>
+      <p>Uji model dalam hitungan detik, tidak perlu setup server sendiri.</p>
+    </div>
+    <div class="card">
+      <h3>Integrasi langsung</h3>
+      <p>Sambungkan ke aplikasi Anda melalui API yang sudah siap pakai.</p>
+    </div>
+    <div class="card">
+      <h3>Pengawasan nyata</h3>
+      <p>Lihat performa model dengan metrik yang relevan, bukan angka hias.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tentang" class="container">
+  <h2>Tentang Akmal AI</h2>
+  <p>Dibuat untuk tim yang ingin fokus pada produk, bukan mengelola server AI. Kami menyediakan alat yang ringkas dan dokumentasi yang jelas.</p>
+</section>
+
+<section id="kontak" class="container contact">
+  <h2>Kontak kami</h2>
+  <p>Ada pertanyaan atau butuh bantuan?</p>
+  <a href="mailto:halo@akmal-ai.id" class="btn">Kirim email ke tim</a>
+</section>
+
+<footer class="container">
+  &copy; 2026 Akmal AI. <a href="#">Kebijakan Privasi</a> &middot; <a href="#">Syarat Layanan</a>
+</footer>
+
+<script>
+  const toggle = document.getElementById('theme');
+  const html = document.documentElement;
+  const saved = localStorage.getItem('theme');
+  if (saved === 'dark') html.classList.add('dark');
+  toggle.addEventListener('click', () => {
+    html.classList.toggle('dark');
+    localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+  });
+</script>
+</body>
+</html>
